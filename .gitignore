@@ -1,0 +1,13 @@
+# לידים ומידע על לקוחות נשמרים ב-CRM בלבד
+*.csv
+*.xls
+*.xlsx
+/leads/
+/exports/
+
+# סודות והגדרות מקומיות
+.env
+.env.*
+.claude/settings.local.json
+
+.DS_Store
